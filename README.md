@@ -42,8 +42,8 @@ src/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com
-   cd movie-curso
+   git clone https://github.com/juanjoserios/movie-api.git
+   cd movie-api-v1
    ```
 
 2. **Instalar dependencias:**
